@@ -235,7 +235,9 @@ export class TripCard extends TeslaMateBaseCard<TripCardConfig> {
       { label: "To", align: "left", render: (r) => r.end_address ?? "—" },
       { label: "Duration", render: (r) => fixed(r.duration_min, 0, " min") },
       { label: `Distance`, render: (r) => fixed(r[this.unitKey("distance")], 1, ` ${unit}`) },
-      { label: "SoC", render: (r) => `${fixed(r.start_battery_level, 0)}% → ${fixed(r.end_battery_level, 0)}%` },
+      // The shared `drives` query keeps Grafana's column aliases, so SoC
+      // arrives as "% Start" / "% End", not start_/end_battery_level (#43).
+      { label: "SoC", render: (r) => `${fixed(r["% Start"], 0)}% → ${fixed(r["% End"], 0)}%` },
       { label: `Wh/${unit}`, render: (r) => fixed(r[this.unitKey("consumption_kwh")], 0), optional: true },
     ];
 
