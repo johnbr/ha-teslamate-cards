@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/johnbr/ha-teslamate-cards/compare/v0.6.3...v0.6.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* show SoC in the Trip card's Drives table ([#44](https://github.com/johnbr/ha-teslamate-cards/issues/44)) ([84a858f](https://github.com/johnbr/ha-teslamate-cards/commit/84a858f6d5b3feaa3ade905aab9c2e011e145659)), closes [#43](https://github.com/johnbr/ha-teslamate-cards/issues/43)
+
 ## [0.6.3](https://github.com/johnbr/ha-teslamate-cards/compare/v0.6.2...v0.6.3) (2026-10-19)
 
 
